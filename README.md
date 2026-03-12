@@ -35,3 +35,8 @@
   <img src="screenshots/summary_screen.png" width="22%" />
 </p>
 
+---
+
+## Demo
+https://github.com/user-attachments/assets/bec5227d-708b-47c0-96c2-039dadc1682b
+
