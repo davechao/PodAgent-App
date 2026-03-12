@@ -1,6 +1,6 @@
 # 🎙️ PodAgent
 
-> AI 幫你「聽 Podcast → 整理摘要」，使用者不需要真的聽完整集。
+> AI 幫你「聽 Podcast → 整理摘要與重點」，使用者不需要真的聽完整集。
 
 ---
 
@@ -9,7 +9,7 @@
 - ⬇️ 下載 MP3 音訊並透過 FFmpeg 切段
 - 🎙️ Whisper STT 語音轉文字
 - 🗂️ 向量化後存入 Pinecone VectorStore
-- 🤖 LLM Agent 自動產生摘要與重點
+- 🤖 做 RAG Pipeline，再由 LLM 生成摘要與重點
 
 ---
 
@@ -22,7 +22,7 @@
       ↓
 ③ AI 分析中（Loading）
       ↓
-④ 摘要 & 重點頁面
+④ 摘要 & 重點列表
 ```
 
 ---
