@@ -38,5 +38,8 @@
 ---
 
 ## Demo
-<video src="https://github.com/davechao/PodAgent-App/raw/main/demo/demo.mp4" controls muted width="320"></video>
+<p align="center">
+  <a href="demo/demo.mp4"><img src="demo/demo.gif" width="270" alt="PodAgent demo" /></a>
+</p>
 
+> 點擊動畫可觀看完整 MP4 影片
