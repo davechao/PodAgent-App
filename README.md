@@ -38,5 +38,5 @@
 ---
 
 ## Demo
-https://github.com/user-attachments/assets/bec5227d-708b-47c0-96c2-039dadc1682b
+<video src="https://github.com/davechao/PodAgent-App/raw/main/demo/demo.mp4" controls muted width="320"></video>
 
